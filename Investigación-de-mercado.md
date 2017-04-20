@@ -13,33 +13,33 @@ La aplicación no tiene un rango de edad específica, puede ser tanto para perso
 ## Perros
 ·         Artículos de perro
 ·         Adiestramiento canino
-·         **# Información sobre distintas razas de perros**
-·         **#  Videos/fotos de perros**
+·         ** Información sobre distintas razas de perros**
+·         ** Videos/fotos de perros**
 ·         Clasificación de perros
  
 ## Mundo Perro
-·        #  Información sobre los perros
+·       **Información sobre los perro**
 ·         Adoptar Perros
 ·         Adiestramiento
-·         # Cuidado
-·         # Alimentación
+·         **Cuidado**
+·          **Alimentación**
 ·         Accesorios
-·         # Consejos
+·          **Consejos**
  
 ## Mundo Animalia
 ·         Criadores
 ·         Adoptar
-·         # Veterinarios
-·         # Consejos
+·          **Veterinarios**
+·         **Consejos**
 ·         Foros
-·         # Fotos/Videos/Nombres para tu perro
+·         **Fotos/Videos**/Nombres para tu perro
  
 ## Perros: Cuidados y Educación
-·         # Cuidados
+·          **Cuidados**
 ·         Adiestramiento
-·         # Alimentación
-·         # Salud
-·         # Curiosidades
+·          **Alimentación**
+·          **Salud**
+·         **Curiosidades**
 ·         Belleza
  
 ## Love My Dog
@@ -48,5 +48,5 @@ La aplicación no tiene un rango de edad específica, puede ser tanto para perso
 ·         Tiene la posibilidad de mandar alertas a los familiares (que el usuario haya ingresado)
 ·         Avisa cuando hay que alimentar, vacunar, bañar al perro a través de alarmas o alertas
 
-Lo que nos gusta de cada aplicación/página web y vamos a implementar en la nuestra esta en grande
+Lo que nos gusta de cada aplicación/página web y vamos a implementar en la nuestra esta en negrita
 
