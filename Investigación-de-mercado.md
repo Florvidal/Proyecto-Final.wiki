@@ -13,8 +13,8 @@ La aplicación no tiene un rango de edad específica, puede ser tanto para perso
 ## Perros
 ·         Artículos de perro
 ·         Adiestramiento canino
-·         # Información sobre distintas razas de perros
-·         #  Videos/fotos de perros
+·         **# Información sobre distintas razas de perros**
+·         **#  Videos/fotos de perros**
 ·         Clasificación de perros
  
 ## Mundo Perro
