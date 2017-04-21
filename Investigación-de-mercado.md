@@ -1,10 +1,10 @@
 **Visión del proyecto**
 Nuestra visión del proyecto es crear una aplicación que les facilite a las personas el cuidado de sus perros.
-Nuestro objetivo principal es mejorar el bienestar del animal, ya sea mostrando cada cuanto y cuando hay que darle de comer,las vacunas que necesita.Si están en una emergencia que ubique el lugar de urgencias más cercano.
+Nuestro objetivo principal es mejorar el bienestar del animal, ya sea mostrando cada cuanto y cuando hay que darle de comer,las vacunas que necesita.Si están en una emergencia que ubique el lugar de urgencias más cercano dependiendo que ubicación eliga.
 
 
 **Posibles usuarios:**
-La aplicación no tiene un rango de edad específica, puede ser tanto para personas de 10 años como para personas de 70, mientras sean capaces de usarla y tengan una celular android.
+La aplicación no tiene un rango de edad específica, puede ser tanto para personas de 10 años como para personas de 70, mientras sean capaces de usarla y tengan un celular android.
 
 
  
