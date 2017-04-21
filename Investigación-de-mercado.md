@@ -46,7 +46,7 @@ La aplicación no tiene un rango de edad específica, puede ser tanto para perso
 (Nuestra Aplicación)
 ·         Contiene acceso a la ubicación donde esté la persona o su perro para mostrar los lugares de urgencia y veterinarias cercanas
 ·         Tiene la posibilidad de mandar alertas a los familiares (que el usuario haya ingresado)
-·         Avisa cuando hay que alimentar, vacunar, bañar al perro a través de alarmas o alertas
+**·         Avisa cuando hay que alimentar, vacunar, bañar al perro a través de alarmas o alertas**
 **.        Información sobre distintas razas de perros**
 **.         Videos/fotos**
 **.         Consejos**
